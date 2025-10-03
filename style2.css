@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: rgb(218, 135, 1);
+    padding: 2px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 100px;
+}
+
+header img {
+    height: 100px;
+    margin-left: 70px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+header nav ul li{
+    display: inline-block;
+    padding: 0 40px;
+    font-size: 20px;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 125px;
+}
+
+header nav ul li:hover{
+    box-shadow: 0 0 2px white;
+    transform: scale(1.2);
+    background-color: rgba(128, 128, 128, 0.219);
+    border-radius: 20px;
+    transition: 0.5s;
+}    
+
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: none;
+}
+
+.banner {
+    background: url("img/banner.png") no-repeat center center/cover;
+    color: black;
+    text-align: center;
+    padding: 100px 300px;
+    position: relative;
+}
+
+.banner h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+h2{
+    font-size: 44px;
+}
+
+.borda{
+    font-size: 19px;
+    color: black;
+    font-weight: bold;
+    padding: 40px;
+    border: 5px solid rgba(0, 255, 255, 0.349);
+    margin-top: 45px;
+    border-radius: 15px;
+    transition: .2s;
+    background-color: rgba(128, 128, 128, 0.37);
+}
+
+.btn-voluntario {
+    background: lightcoral;
+    color: black;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-voluntario:hover {
+    background: #e68a00;
+    box-shadow: 0px 0px 35px white;
+    background-color: cyan;
+    transform: scale(1.03);
+    transition: 1s;
+}
+
+.intro {
+    padding: 40px 20px;
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+}
+
+footer{
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 2px;
+    align-items: center;
+    width: 100%;
+}
+
+footer p{
+    padding: 5px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: lightblue;
+}

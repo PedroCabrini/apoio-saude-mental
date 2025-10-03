@@ -1,0 +1,227 @@
+/*ESTILOZAÇÃO GERAL*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Michroma", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.flex{
+    display: flex;
+}
+
+
+body{
+    background-color: black;
+    height: 100vh;
+}
+
+.front{
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+h2.titulo{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+}
+
+h2.titulo span{
+    color: #007BFF;
+}
+button:hover{
+    box-shadow: 0px 0px 8px #007bffcd;
+    transform: scale(1.15);
+}
+
+/*ESTILO DO CABEÇALHO*/
+
+header{
+    padding: 40px 4%;
+}
+
+header > .front{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a{
+    color: #5c5c5c;
+     text-decoration: none;
+     display: inline-block;
+     transition: .2s;
+}
+
+header a:hover{
+    color:rgb(92, 92, 222);
+    transform: scale(1.15);
+}
+
+header nav ul{
+    list-style-type: none;
+   
+}
+
+header nav ul li{
+    display: inline-block;
+    padding: 0 40px;
+}
+
+header .btn button{
+    padding: 10px 40px;
+    font-size: 10px;
+    font-weight: 700;
+    background-color: #007BFF;  
+    border: 0;
+    border-radius: 40px;
+    cursor: pointer;
+}
+
+header .btn button:hover{
+    box-shadow: 0px 0px 8px #007bffcd;
+}
+
+/* ESTILO DO TOPO DO SITE */
+
+section.topo{
+    padding: 40px 4%;
+}
+
+section.topo.flex{
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+
+.topo h1{
+    color: white;
+    font-size: 38px;
+    line-height: 40px;
+}
+
+p{
+    color: white;
+    margin: 0 50px;
+}
+
+.topo .img-topo img{
+    margin: 0 ;
+    box-shadow: 0px 0px 8px rgb(2, 2, 148);
+    border: 0;
+    border-radius: 40px;
+}
+
+/*ESTILO DAS ESPECIALIDADES*/
+section.Especialidades{
+    padding: 40px 4%;
+}
+
+section.Especialidades .flex{
+    gap: 60px;
+}
+
+.Especialidades .especialidades-box{
+    color: white;
+    padding: 40px;
+    margin-top: 30px;
+    border-radius: 20px;
+    transition: .2s;
+}
+
+.Especialidades .especialidades-box:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 18px rgba(255, 255, 255, 0.442);
+}
+
+.Especialidades .especialidades-box i{
+    font-size: 58px;
+    color: #007BFF;
+}
+
+.Especialidades .especialidades-box h3{
+    font-size: 22px;
+    margin: 15px 0;
+}
+
+/*ESTILO SOBRE MIM*/
+
+.sobre .img-sobre img{
+    margin: 0 ;
+    box-shadow: 0px 0px 38px rgba(255, 255, 255, 0.399);
+    border: 0;
+    border-radius: 40px;
+}
+
+section .sobre{
+    padding: 40px 4%;
+}
+
+section.sobre .flex{
+    align-items: center;
+    gap: 60px;
+}
+
+.sobre .text-sobre{
+    color: white;
+}
+
+.sobre .text-sobre h2{
+    font-size: 40px;
+    line-height: 40px;
+    margin-bottom: 30;
+}
+
+.sobre .text-sobre h2 span{
+    color: #007BFF;
+    display: block;
+}
+
+.sobre .text-sobre p{
+    margin: 20px 0;
+    text-align: justify;
+}
+
+.btn-social button{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #007BFF;
+    font-size: 25px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+}
+
+/* ESTILO DO RODAPÉ */
+
+footer{
+    padding: 20px 4%;
+    box-shadow: 0 0 10px 7px rgb(255, 255, 255, 0.492);
+}
+
+footer .flex{
+    justify-content: space-between ;
+}
+
+footer .line-footer{
+    padding: 20px 0;
+}
+
+.borda{
+    border-top: 2px solid #007BFF;
+}
+
+footer .line-footer p i{
+    color: #007BFF;
+    font-size: 22px;
+}
+
+footer .line-footer p a{
+    color: white;
+}

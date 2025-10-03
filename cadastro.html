@@ -1,0 +1,82 @@
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Formulário de Voluntariado</title>
+<link rel="stylesheet" href="css/style_cad.css">
+<link rel="shortcut icon" type="imagex/png" href="img/logo.png">
+</head>
+<body>
+<main class="container">
+<header class="header">
+<h1>Formulário de Voluntariado </h1>
+</header>
+    <div class="form-container">
+        <form>
+            <h2>Informações Pessoais</h2>
+        
+            <label for="nome">Nome completo</label>
+            <input id="nome"type="text" required placeholder="Seu nome completo">
+
+            <label for="email">E-mail*</label>
+            <input id="email" type="email" required placeholder="email@exemplo.com">
+
+
+            <label for="telefone">Telefone/WhatsApp</label>
+            <input id="telefone" type="tel" pattern="\(\{2}\)\s\d{5}-\d{4}" placeholder="(XX) XXXXX-XXXX">
+
+
+            <label for="idade">Idade</label>
+            <input id="idade" type="number" min="16" placeholder="Ex: 28">
+
+
+            <label for="cidade">Cidade / Estado</label>
+            <input id="cidade" name="cidade" type="text" placeholder="São Paulo, SP">
+    
+    <h2>Perfil Profissional</h2>
+
+            <label for="formacao">Formação / Profissão</label> 
+            <input id="formacao" name="formacao" type="text" placeholder="Ex: Psicólogo(a), Estudante de Psicologia, Voluntário(a)">
+            <label>Área de atuação</label>
+            <select id="periodo">
+                <option value="psico">Psicólogo</option>
+                <option value="tera">Terapeuta</option>
+                <option value="gp">Grupo de Apoio</option>
+                <option value="outro">Outro</option>
+            </select>
+
+
+    <h2>Disponibilidade</h2>
+
+        <label>Dias da semana que pode atuar:</label> 
+            <div class="checkbox-group">
+                <label><input type="checkbox" id="1" value="dom"> Dom</label> 
+                <label><input type="checkbox" id="2" value="seg"> Seg</label>
+                <label><input type="checkbox" id="3" value="ter"> Ter</label>
+                <label><input type="checkbox" id="4" value="qua"> Qua</label>
+                <label><input type="checkbox" id="5" value="qui"> Qui</label>
+                <label><input type="checkbox" id="6" value="sex"> Sex</label>
+                <label><input type="checkbox" id="7" value="sab"> Sáb</label>
+            </div>
+
+        <label for="periodo">Período do dia</label>
+            <select id="periodo">
+                <option value="manha">Manhã</option>
+                <option value="tarde">Tarde</option>
+                <option value="noite">Noite</option>
+                <option value="flex">Flexível</option>
+            </select>
+          
+            <label for="modalidade">Modalidade</label>
+            <select id="modalidade">
+                <option value="online">Online</option>
+                <option value="presencial">Presencial</option>
+                <option value="hibrido">Híbrido</option>
+            </select>
+
+             <label for="motivacao">Motivação para ser voluntário</label>
+            <textarea id="motivacao"rows="5" placeholder="Por que deseja se voluntariar?"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+</html>

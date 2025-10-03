@@ -1,0 +1,268 @@
+/* ESTILO GERAL */
+*{margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;}
+
+body{background-color: rgb(0, 0, 0);}
+
+.contato{color: black;}
+
+.interface{
+    max-width: 1280;
+    margin: 0 auto;
+}
+
+.flex{
+    display: flex;
+}
+
+.foto{
+    width: 400px;
+}
+
+.logo{
+    width: 290px;
+}
+/* CABEÇALHO DO PORTFOLIO*/
+
+header{
+    padding: 40px 4%;
+}
+
+header > .interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a{
+    color: gray;
+    text-decoration: none;
+    display: inline-block;
+}
+header a:hover{
+    color: white;
+    transform: scale(1.1);
+}
+
+header nav ul{
+    list-style-type: none;
+}
+
+header ul li{
+    display: inline-block;
+    padding: 0 30px;
+}
+
+header .contato button{
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: aqua;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+header .contato button:hover{
+    box-shadow: 0px 0px 8px rgb(174, 196, 196);
+}
+
+/* TOPO DO PORTFOLIO */
+
+section.topo{
+    padding: 40px 4%;
+    padding-bottom: 60px ;
+}
+
+section.topo .flex{
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+}
+
+.topo h1{
+    color: white;
+    font-size: 50px;
+    margin-bottom: 50px;
+}
+
+.topo h1 span{
+   color: aqua;
+   font-size: 50px;
+}
+
+.topo p{
+    color: white;
+    text-align: justify;
+    font-size: 18px;
+}
+
+
+/* CURSOS DO PORTFÓLIO*/
+
+section.cursos{
+    padding: 40px 4%;
+    padding-bottom: 40px 4%;
+    box-shadow: 0 0 40px 5px #ffffff46;
+}
+
+section.cursos .flex{
+    justify-content: space-around;
+}
+
+.interface h2{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.box-curso{
+    color: white;
+    padding: 70px;
+    border-radius: 20px;
+    margin-top: 20px;
+    transition: .2s;
+    height: 500px;
+    width: 400px;
+    margin-left: 20px;
+}
+
+.box-curso:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.705);
+}
+
+.box-curso i{
+    font-size: 58px;
+    color: aqua;
+    justify-content: center;
+    display: flex;
+    margin-bottom: 70px;
+}
+
+.box-curso h3{
+    font-size: 28px;
+    display: flex;
+    /* justify-content: left;     */
+}
+
+.box-curso p{
+    margin-top: 20px;
+}
+
+/* SOBRE MIM PORTFOLIO */
+
+section.sobre{
+    padding: 40px 4%;
+}
+
+.sobre .titulo{
+    text-align: center;
+}
+
+section.sobre .flex{
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.sobre h1{
+    color: white;
+    margin-bottom: 40px;
+    font-size: 40px;
+}
+
+.sobre h1 span{
+    color: aqua;
+
+}
+
+.sobre p{
+    color: white;
+    margin: 10px;
+    margin-right: 60px;
+    text-align: justify;
+    font-size: 18px;
+}
+
+/* RODAPÉ PORTFOLIO */
+
+.logo2{
+    width: 200px;
+}
+
+footer{
+    padding: 60px 4%;
+    box-shadow: 0 0 10px 5px #ffffff73;
+}
+
+footer .flex{
+    justify-content: space-between;
+}
+
+.btn-social button{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: aqua;
+    font-size: 22px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+}
+
+.btn-social button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.705);
+}
+
+footer .line-footer{
+    padding: 20px 0;
+}
+
+.borda{
+    border-top: 2px solid aqua;
+}
+
+footer .line-footer p i{
+    color: aqua;
+    font-size: 22px;
+}
+
+footer .line-footer p a{
+    color: white;
+    display: inline;
+}
+
+footer p a{
+    color: gray;
+    text-decoration: none;
+    display: flex;
+}
+footer p a:hover{
+    color: white;
+    transform: scale(1.1);
+}
+.btn-inicio{
+    display: inline;
+}
+
+.btn-inicio button{
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: aqua;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+} 
+
+.btn-inicio button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.705);
+}
+
